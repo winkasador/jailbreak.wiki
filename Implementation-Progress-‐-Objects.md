@@ -33,7 +33,7 @@
 | Metalshop Door | Unimplemented
 | Contraband Detector | Unimplemented
 | Security Camera | Unimplemented
-| Sink | Unimplemented
+| Sink | Implemented
 | Laundry Dirty | Unimplemented
 | Laundry Clean | Unimplemented
 | Library Door | Unimplemented
