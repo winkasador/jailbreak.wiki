@@ -1,96 +1,96 @@
-| Object | State | Notes |
+| Object | Implemented | Notes |
 | - | - | - |
-| Inmate Bed | Unimplemented |
-| Chair | Unimplemented
-| Toilet | Unimplemented
-| Oven | Unimplemented
-| Washing Machine | Unimplemented
-| Bookcase | Unimplemented
-| Treadmill | Unimplemented
-| Weights | Unimplemented
-| Inmate Desk | Unimplemented
-| Freezer | Unimplemented
-| Canteen food | Unimplemented
-| Infirmary bed | Unimplemented
-| Table | Unimplemented
-| Guard Shower | Unimplemented
-| Cutlery Tray | Unimplemented
-| Inmate Rollcall | Unimplemented
-| Guard Rollcall | Unimplemented
-| Inmate Freeroam | Unimplemented
-| Guard Freeroam | Unimplemented
-| Inmate Shower | Unimplemented
-| Guard canteen | Unimplemented
-| Inmate food collection | Unimplemented
-| Door | Semi-implemented | Missing SFX |
-| Cell Door | Unimplemented
-| Outer Door | Unimplemented
-| Utility Door | Unimplemented
-| Kitchen Door | Unimplemented
-| Laundry Door | Unimplemented
-| Janitor Door | Unimplemented
-| Staff Door | Unimplemented
-| Metalshop Door | Unimplemented
-| Contraband Detector | Unimplemented
-| Security Camera | Unimplemented
-| Sink | Implemented
-| Laundry Dirty | Unimplemented
-| Laundry Clean | Unimplemented
-| Library Door | Unimplemented
-| Woodshop Door | Unimplemented
-| Guard Gym | Unimplemented
-| Minefield | Unimplemented
-| Timber Supplies | Semi-implemented | Missing SFX, Timber not implemented |
-| Furniture | Unimplemented
-| Metal plates | Unimplemented
-| License Plates | Unimplemented
-| License Press | Unimplemented
-| Job Board | Unimplemented
-| Cleaning Supplies | Unimplemented
-| Medical Supplies | Unimplemented
-| Light source | Unimplemented
-| Vent cover | Unimplemented
-| Vent slats horizontal | Unimplemented
-| Ladder Up | Unimplemented
-| Ladder Down | Unimplemented
-| Player Bed | Unimplemented
-| Player Desk | Unimplemented
-| Guard Bed | Unimplemented
-| Tower Guard | Unimplemented
-| Solitary Bed | Unimplemented
-| Spotlight | Unimplemented
-| Prisoner Stash | Unimplemented
-| Generator | Unimplemented
-| Jeep Waypoint | Unimplemented
-| Cabinet | Semi-implemented | Not usable
-| Computer | Unimplemented
-| Visitation - Visitors | Unimplemented
-| Visitation - Inmates | Unimplemented
-| NPC Spawn | Unimplemented
-| NPC Employment Office | Unimplemented
-| Payphone | Unimplemented
-| Master Door | Unimplemented
-| Delivery Job Truck | Unimplemented
-| Tailor Fabric | Unimplemented
-| Tailor Clothing | Unimplemented
-| Book chest | Unimplemented
-| Mailroom File | Unimplemented
-| Mailroom Door | Unimplemented
-| Gardening Door | Unimplemented
-| Tailor Door | Unimplemented
-| Deliveries Door | Unimplemented
-| Cable TV | Unimplemented
-| Sun Lounger | Unimplemented
-| Gardening Tools | Unimplemented
-| Jogging Mat | Unimplemented
-| Pushup Mat | Unimplemented
-| Delivery Job Storage | Unimplemented
-| NPC Medic Waypoint | Unimplemented
-| Skipping Mat | Unimplemented
-| Punch Bag | Unimplemented
-| Speed Bag | Unimplemented
-| Zipline | Unimplemented
-| Zipline End | Unimplemented
-| Chin-Up Bar | Unimplemented
-| Vent slats vertical | Unimplemented
-| Delivery Job Truck | Unimplemented
+| Inmate Bed | No |
+| Chair | No
+| Toilet | No
+| Oven | No
+| Washing Machine | No
+| Bookcase | No
+| Treadmill | No
+| Weights | No
+| Inmate Desk | No
+| Freezer | No
+| Canteen food | No
+| Infirmary bed | No
+| Table | No
+| Guard Shower | No
+| Cutlery Tray | No
+| Inmate Rollcall | No
+| Guard Rollcall | No
+| Inmate Freeroam | No
+| Guard Freeroam | No
+| Inmate Shower | No
+| Guard canteen | No
+| Inmate food collection | No
+| Door | Partially | Missing SFX |
+| Cell Door | No
+| Outer Door | No
+| Utility Door | No
+| Kitchen Door | No
+| Laundry Door | No
+| Janitor Door | No
+| Staff Door | No
+| Metalshop Door | No
+| Contraband Detector | No
+| Security Camera | No
+| Sink | Yes
+| Laundry Dirty | No
+| Laundry Clean | No
+| Library Door | No
+| Woodshop Door | No
+| Guard Gym | No
+| Minefield | No
+| Timber Supplies | Partially | Missing SFX, Timber not implemented |
+| Furniture | No
+| Metal plates | No
+| License Plates | No
+| License Press | No
+| Job Board | No
+| Cleaning Supplies | No
+| Medical Supplies | No
+| Light source | No
+| Vent cover | No
+| Vent slats horizontal | No
+| Ladder Up | No
+| Ladder Down | No
+| Player Bed | No
+| Player Desk | No
+| Guard Bed | No
+| Tower Guard | No
+| Solitary Bed | No
+| Spotlight | No
+| Prisoner Stash | No
+| Generator | No
+| Jeep Waypoint | No
+| Cabinet | Partially | Not usable
+| Computer | No
+| Visitation - Visitors | No
+| Visitation - Inmates | No
+| NPC Spawn | No
+| NPC Employment Office | No
+| Payphone | No
+| Master Door | No
+| Delivery Job Truck | No
+| Tailor Fabric | No
+| Tailor Clothing | No
+| Book chest | No
+| Mailroom File | No
+| Mailroom Door | No
+| Gardening Door | No
+| Tailor Door | No
+| Deliveries Door | No
+| Cable TV | No
+| Sun Lounger | No
+| Gardening Tools | No
+| Jogging Mat | No
+| Pushup Mat | No
+| Delivery Job Storage | No
+| NPC Medic Waypoint | No
+| Skipping Mat | No
+| Punch Bag | No
+| Speed Bag | No
+| Zipline | No
+| Zipline End | No
+| Chin-Up Bar | No
+| Vent slats vertical | No
+| Delivery Job Truck | No
