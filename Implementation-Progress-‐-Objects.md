@@ -1,96 +1,114 @@
-| Object | Implemented | Notes |
-| - | - | - |
-| Inmate Bed | No |
-| Chair | No
-| Toilet | No
-| Oven | No
-| Washing Machine | No
-| Bookcase | No
-| Treadmill | No
-| Weights | No
-| Inmate Desk | No
-| Freezer | No
-| Canteen food | No
-| Infirmary bed | No
-| Table | No
-| Guard Shower | No
-| Cutlery Tray | No
-| Inmate Rollcall | No
-| Guard Rollcall | No
-| Inmate Freeroam | No
-| Guard Freeroam | No
-| Inmate Shower | No
-| Guard canteen | No
-| Inmate food collection | No
-| Door | Partially | Missing SFX |
-| Cell Door | No
-| Outer Door | No
-| Utility Door | No
-| Kitchen Door | No
-| Laundry Door | No
-| Janitor Door | No
-| Staff Door | No
-| Metalshop Door | No
-| Contraband Detector | No
-| Security Camera | No
-| Sink | Yes
-| Laundry Dirty | No
-| Laundry Clean | No
-| Library Door | No
-| Woodshop Door | No
-| Guard Gym | No
-| Minefield | No
-| Timber Supplies | Partially | Missing SFX, Timber not implemented |
-| Furniture | No
-| Metal plates | No
-| License Plates | No
-| License Press | No
-| Job Board | No
-| Cleaning Supplies | No
-| Medical Supplies | No
-| Light source | No
-| Vent cover | No
-| Vent slats horizontal | No
-| Ladder Up | No
-| Ladder Down | No
-| Player Bed | No
-| Player Desk | No
-| Guard Bed | No
-| Tower Guard | No
-| Solitary Bed | No
-| Spotlight | No
-| Prisoner Stash | No
-| Generator | No
-| Jeep Waypoint | No
-| Cabinet | Partially | Not usable
-| Computer | No
-| Visitation - Visitors | No
-| Visitation - Inmates | No
-| NPC Spawn | No
-| NPC Employment Office | No
-| Payphone | No
-| Master Door | No
-| Delivery Job Truck | No
-| Tailor Fabric | No
-| Tailor Clothing | No
-| Book chest | No
-| Mailroom File | No
-| Mailroom Door | No
-| Gardening Door | No
-| Tailor Door | No
-| Deliveries Door | No
-| Cable TV | No
-| Sun Lounger | No
-| Gardening Tools | No
-| Jogging Mat | No
-| Pushup Mat | No
-| Delivery Job Storage | No
-| NPC Medic Waypoint | No
-| Skipping Mat | No
-| Punch Bag | No
-| Speed Bag | No
-| Zipline | No
-| Zipline End | No
-| Chin-Up Bar | No
-| Vent slats vertical | No
-| Delivery Job Truck | No
+> #### Legend  
+> ❌ - Not implemented  
+> 🚧 - Incomplete  
+> ✅ - Fully implemented  
+
+### Doors
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Door | 🚧 | Missing SFX |
+| Staff Door | ❌
+| Utility Door | ❌
+| Cell Door | ❌
+| Work Door | ❌ | | Combines all work doors
+| Outer Door | ❌
+| Master Door | ❌
+| Outfit Door | ❌ | | DLC Object
+
+### Gym
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Treadmill | ❌
+| Weights | ❌
+| Chin-Up Bar | ❌
+| Jogging Mat | ❌
+| Pushup Mat | ❌
+| Skipping Mat | ❌
+| Punch Bag | ❌
+| Speed Bag | ❌
+
+### Waypoints
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Inmate Rollcall | ❌
+| Inmate food collection | ❌
+| Inmate Freeroam | ❌
+| Inmate Shower | ❌
+| Guard Rollcall | ❌
+| Guard canteen | ❌
+| Guard Freeroam | ❌
+| Guard Gym | ❌
+| Guard Shower | ❌
+| NPC Spawn | ❌
+| NPC Employment Office | ❌
+| NPC Medic | ❌
+| Jeep Turn | ❌ | | Combines the 4 directional waypoints
+
+### Cell
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Inmate Bed | ❌ | | Can be selected as the player bed using a flag.
+| Inmate Desk | ❌ | | Can be selected as the player desk using a flag.
+| Toilet | ❌ |
+| Cable TV | ❌
+
+### Security
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Contraband Detector | ❌
+| Security Camera | ❌
+| Solitary Bed | ❌
+| Guard Bed | ❌
+| Tower Guard | ❌
+| Spotlight | ❌
+| Minefield | ❌
+| Generator | ❌
+| Vent Slats | ❌
+
+### Work
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Job Board | ❌
+| Freezer | 🚧 | Can't be climbed
+| Oven | 🚧 | Missing SFX, can't cook things
+| Food Tray | ❌
+| Laundry Dirty | ❌
+| Washing Machine | ❌
+| Laundry Clean | ❌
+| Delivery Job Truck | ❌
+| Delivery Job Storage | ❌
+| Timber Supplies | 🚧 | Missing SFX |
+| Furniture | ❌
+| Metal Plates | ❌
+| License Press | ❌
+| License Plates | ❌
+| Tailor Fabric | ❌
+| Tailor Clothing | ❌
+| Book chest | ❌
+| Mailroom File | ❌
+| Cleaning Supplies | ❌
+| Gardening Tools | ❌
+
+### Misc
+| Object | Implemented | Issues | Notes |
+| - | - | - | - |
+| Chair | ❌
+| Table | ❌
+| Cutlery Tray | ❌
+| Sink | ✅
+| Bookcase | ❌
+| Computer | ❌
+| Infirmary bed | ❌
+| Medical Supplies | ❌
+| Light Source | ❌
+| Ladder Up | ❌
+| Ladder Down | ❌
+| Vent Cover | ❌
+| Prisoner Stash | ❌
+| Cabinet | 🚧 | Not usable
+| Visitation (Visitors) | ❌
+| Visitation (Inmates) | ❌
+| Payphone | ❌
+| Sun Lounger | ❌
+| Zipline | ❌
+| Zipline End | ❌
